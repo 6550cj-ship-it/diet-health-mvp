@@ -52,3 +52,9 @@ OFF 商品单独标注来源和 ODbL，缺少任一必要营养字段时跳过�
 - 当前离线食物库 `data/sample_foods.json` 是按 USDA FoodData Central 风格整理的通用公开值，只作演示用。USDA FoodData Central 采用 CC0 许可。
 - Open Food Facts 的数据库采用 ODbL 许可。正式接入后需要注明来源，从它衍生的数据库也必须以 ODbL 共享。
 - 未使用《中国食物成分表》或任何未标明许可证的转写数据。
+
+## 动效展示页
+
+用浏览器直接打开 `web/diet-mvp-showcase.html`，无需服务器，可离线使用。页面数字是 MVP 示例输出（28 岁女性，168 cm，65 kg，低活动，维持体重），属于示例数据，并非医疗建议。
+
+![动效展示页](docs/screenshots/showcase-desktop.png)
